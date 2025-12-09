@@ -27,7 +27,7 @@ defineProps<{
 const emit = defineEmits<{
   (e: 'update:modelValue', value: string): void;
   (e: 'search'): void;
-}>();
+}>();  //un emit declara qué eventos puede “emitir” (disparar) este componente, lanza eventos hacia el padre.
 
 const onInput = (event: Event) => {
   const target = event.target as HTMLInputElement;
